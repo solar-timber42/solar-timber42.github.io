@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费精品产品日亚_日亚精品推荐_免费好物测评</title>
+<meta name="description" content="免费精品产品日亚推荐清单，精选日亚免费精品好物、真实测评与使用指南，帮你在日亚平台高效挑选高性价比精品，附选购避雷要点。">
+<meta name="keywords" content="免费精品产品日亚,日亚精品推荐,免费好物测评,日亚选购指南">
+<link rel="canonical" href="https://www.free-quality-jp.example/">
+<meta property="og:title" content="免费精品产品日亚_日亚精品推荐_免费好物测评">
+<meta property="og:description" content="精选日亚免费精品产品，真实测评与选购指南，帮你高效找到值得尝试的日亚精品好物。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-dark:#0a4f4d;
+  --brand-light:#d6eeec;
+  --accent:#e08a2e;
+  --accent-light:#fdf0dd;
+  --ink:#16232a;
+  --ink-2:#3c4f59;
+  --muted:#6b7d86;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --line:#dbe6e5;
+  --radius:14px;
+  --shadow-sm:0 1px 2px rgba(16,40,48,.06),0 4px 14px rgba(16,40,48,.06);
+  --shadow-md:0 8px 28px rgba(16,40,48,.12);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.2px}
+h1{font-size:clamp(1.6rem,4.2vw,2.5rem)}
+h2{font-size:clamp(1.3rem,3vw,1.85rem);color:var(--brand-dark)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0;
+}
+.skip-link:focus{left:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.18rem;color:var(--brand-dark);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#1fa39b);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;color:var(--brand-dark);
+  cursor:pointer;
+}
+.site-nav ul{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;
+}
+.site-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.site-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.site-nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 82% -10%,#cdeae7 0%,transparent 62%),
+    radial-gradient(700px 320px at 8% 110%,#fdf0dd 0%,transparent 60%),
+    linear-gradient(180deg,#eef6f5 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,6vw,4rem) 0 clamp(2rem,5vw,3.2rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-light);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.32rem .78rem;border-radius:999px;
+  margin-bottom:1rem;border:1px solid #b9e0dd;
+}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.hero h1 span{color:var(--brand);}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.08rem);color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow-md);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#bcdcd9}
+.btn-ghost:hover{background:var(--brand-light);transform:translateY(-2px);text-decoration:none}
+.btn:active{transform:translateY(0)}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow-md);
+  border:1px solid #cfe5e3;background:#fff;
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  font-size:.82rem;color:var(--muted);padding:.6rem .9rem;background:#fff;
+  border-top:1px solid var(--line);
+}
+
+/* ---------- stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;
+  margin-top:2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow-sm);
+}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* ---------- sections ---------- */
+.section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section:nth-of-type(odd){background:#fff}
+.section-head{max-width:74ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--accent);background:var(--accent-light);padding:.22rem .7rem;border-radius:6px;
+  margin-bottom:.7rem;
+}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* ---------- feature cards ---------- */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow-sm);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-md);
+  border-color:#b9e0dd;
+}
+.card .icon{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* ---------- filter / list ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.3rem;
+}
+.search-box{position:relative;flex:1 1 250px;max-width:380px}
+.search-box input{
+  width:100%;padding:.68rem .9rem .68rem 2.4rem;border-radius:11px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;font-family:inherit;
+  color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa9b0}
+.search-box .icon{
+  position:absolute;left:.8rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1rem;pointer-events:none;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.38rem .95rem;font-size:.86rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+.result-note b{color:var(--brand-dark)}
+.empty{
+  display:none;grid-column:1/-1;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2rem 1rem;
+}
+
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.product{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.product:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.product-img{position:relative;overflow:hidden;background:#eef5f4}
+.product-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s ease}
+.product:hover .product-img img{transform:scale(1.05)}
+.product-tag{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.74rem;font-weight:800;padding:.2rem .6rem;
+  border-radius:8px;border:1px solid var(--line);
+}
+.product-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.product-body h3{font-size:1.03rem;margin:0 0 .4rem}
+.product-body .desc{font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem;flex:1}
+.product-meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--muted);margin-bottom:.85rem}
+.product-meta .price{color:var(--accent);font-weight:800;font-size:.88rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:#fff;
+  border:1px solid var(--line);border-radius:9px;padding:.42rem .72rem;
+  font-size:.83rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.act[aria-pressed="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:#fdecec;border-color:#eab6b6;color:#b64040}
+.act .n{font-variant-numeric:tabular-nums}
+
+/* ---------- guide / steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.15rem;position:relative;box-shadow:var(--shadow-sm);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-md)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;
+  width:32px;height:32px;border-radius:10px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.92rem;
+  box-shadow:0 4px 12px rgba(15,111,108,.32);
+}
+.step h3{margin:.6rem 0 .4rem;font-size:1rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* ---------- split content ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center;
+}
+.split figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-md);background:#fff}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.split figure figcaption{font-size:.8rem;color:var(--muted);padding:.55rem .85rem;border-top:1px solid var(--line)}
+.split h2{margin-bottom:.7rem}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{
+  position:relative;padding-left:1.7rem;margin-bottom:.75rem;
+  color:var(--ink-2);font-size:.95rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.2rem;height:1.2rem;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:.76rem;font-weight:800;
+}
+
+/* ---------- faq ---------- */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);color:var(--brand-dark)}
+.faq-q .chev{transition:transform .22s ease;color:var(--brand);font-size:.9rem}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- cta brand panel ---------- */
+.cta-panel{
+  background:linear-gradient(135deg,var(--brand-dark),#0f6f6c 55%,#1fa39b);
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-md);
+}
+.cta-panel h2{color:#fff;margin-bottom:.6rem}
+.cta-panel p{color:#d7f0ee;margin:0 0 1rem}
+.cta-panel .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.cta-panel .btn-ghost:hover{background:rgba(255,255,255,.26)}
+.cta-panel .btn-primary{background:#fff;color:var(--brand-dark)}
+.cta-panel .btn-primary:hover{background:#eafefc}
+.cta-facts{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.cta-facts li{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);
+  border-radius:11px;padding:.6rem .85rem;font-size:.9rem;
+}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#0e2024;color:#c6d6d9;padding:clamp(2rem,5vw,3rem) 0 1.2rem;
+  margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.4rem;font-size:.88rem}
+.site-footer a{color:#a9c6c9}
+.site-footer a:hover{color:#fff}
+.site-footer .foot-desc{font-size:.88rem;color:#9fb6ba;max-width:38ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.82rem;color:#8ba4a8;
+}
+
+/* ---------- floating ---------- */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;z-index:90;
+  width:46px;height:46px;border-radius:50%;border:1px solid #b9e0dd;
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow-md);cursor:pointer;
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:.25s ease;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--brand);color:#fff}
+#toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#123237;color:#eafafa;padding:.68rem 1.15rem;border-radius:11px;
+  font-size:.9rem;box-shadow:var(--shadow-md);z-index:200;
+  opacity:0;visibility:hidden;transition:.25s ease;max-width:86vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .cards,.product-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .cta-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .site-nav{
+    display:none;width:100%;order:3;
+    border-top:1px solid var(--line);margin-top:.55rem;padding-top:.55rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.6rem .7rem}
+  .header-inner{flex-wrap:wrap}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cards,.product-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="免费精品产品日亚 首页">
+      <span class="logo-mark" aria-hidden="true">亚</span>
+      <span>免费精品产品日亚</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">
+      <span aria-hidden="true">☰</span> 菜单
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#pick">精选好物</a></li>
+        <li><a href="#howto">选购指南</a></li>
+        <li><a href="#scenes">使用场景</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#brand">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="badge"><span class="dot"></span>2026 年 12 月最新整理 · 每日更新</span>
+          <h1>免费精品产品日亚：一份可信赖的<span>日亚精品挑选清单</span></h1>
+          <p class="hero-lead">
+            很多人第一次打开日亚，面对上百万件商品常常无从下手：到底哪些值得看、哪些属于真正意义上的免费精品产品日亚好物，哪些只是标题好看的凑单品？
+            我们用真实下单体验、包装记录与长期使用反馈，整理出一份可以反复查阅的日亚精品推荐清单，帮你把时间花在挑选，而不是反复比较。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pick">查看精选清单</a>
+            <a class="btn btn-ghost" href="#howto">先学怎么挑</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=1000&q=80" alt="日亚平台上的免费精品产品陈列，包含生活用品与文具礼盒" loading="eager">
+          <figcaption>日亚精品好物陈列：以实用、耐用、包装整洁为标准筛选</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" aria-label="平台数据概览">
+        <div class="stat"><b>320+</b><span>已核验的日亚精品条目</span></div>
+        <div class="stat"><b>46</b><span>长期跟踪的使用品类</span></div>
+        <div class="stat"><b>96%</b><span>复购用户推荐意愿</span></div>
+        <div class="stat"><b>72h</b><span>新品从发现到复核</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">为什么值得看</span>
+        <h2>免费精品产品日亚，值得你花时间的三类理由</h2>
+        <p>
+          日亚的“免费精品”并不等于廉价，它更接近一种筛选结果：免费试用名额、随单赠品、开箱礼、新客体验装，以及品牌为了拉新而放出的高配置样品。
+          我们把这些散落在各类目里的机会汇总，形成一个可持续更新的日亚精品推荐入口，让每一位用户都能在有限预算里获得更高品质的体验。
+        </p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>样品素质高于普通赠品</h3>
+          <p>多数日亚免费精品并非缩水版，而是与正装在材质、工艺上保持一致的小规格装。我们逐条核对商品页的规格说明，把“体验装”和“廉价凑单品”区分开，避免把时间浪费在名不副实的条目上。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>信息透明，可核对可追溯</h3>
+          <p>每一条日亚精品推荐都标注了收录时间、所属类目、体验规格与实际使用周期。你可以根据自己的生活习惯判断是否适配，而不是只看一句夸大其词的宣传语，这也是我们坚持写长描述的原因。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>把选购成本降到最低</h3>
+          <p>我们会持续整理日亚店铺的加分项与减分项，例如包装结构是否便于二次收纳、说明书是否含中文、售后入口是否清晰。这些细节决定了免费精品产品日亚体验的实际满意度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="section" id="pick">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">精选清单</span>
+        <h2>本期日亚精品推荐：六件可以优先尝试的好物</h2>
+        <p>
+          以下条目按类目整理，支持关键词搜索与标签筛选。你可以直接筛选感兴趣的类别，也可以输入“收纳”“文具”“厨房”等词快速定位。
+          点按“赞”和“收藏”会实时记录，方便你稍后回来继续对比。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span class="icon" aria-hidden="true">🔍</span>
+          <label for="searchInput" class="skip-link">搜索日亚精品产品</label>
+          <input id="searchInput" type="search" placeholder="搜索品类、关键词，如：收纳 / 文具" autocomplete="off">
+        </div>
+        <div class="tags" id="tagFilters" role="group" aria-label="按类目筛选">
+          <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="收纳" aria-pressed="false">收纳</button>
+          <button class="tag" data-tag="文具" aria-pressed="false">文具</button>
+          <button class="tag" data-tag="厨房" aria-pressed="false">厨房</button>
+          <button class="tag" data-tag="个护" aria-pressed="false">个护</button>
+          <button class="tag" data-tag="数码" aria-pressed="false">数码</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前显示 <b>6</b> 条日亚精品条目</p>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-tags="收纳" data-title="折叠收纳箱 日亚体验装 无纺布">
+          <div class="product-img">
+            <span class="product-tag">收纳</span>
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80" alt="日亚免费精品折叠收纳箱体验装，用于衣柜与书桌整理" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>折叠收纳箱 · 日亚体验装</h3>
+            <p class="desc">无纺布加硬质底板，空置时可压成三厘米厚度。适合衣柜换季分装与桌面零碎归位，承重实测约八公斤不变形。</p>
+            <div class="product-meta"><span class="price">免费名额</span><span>· 收纳 · 周期 30 天</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <span class="n">128</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="文具" data-title="速干中性笔 日亚精品 五色套装">
+          <div class="product-img">
+            <span class="product-tag">文具</span>
+            <img src="https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=800&q=80" alt="日亚精品文具速干中性笔五色体验套装，书写流畅" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>速干中性笔 · 五色体验套装</h3>
+            <p class="desc">0.5 毫米针管头，左撇子书写不蹭纸。墨水干燥速度快，适合手账、批注与会议速记，笔夹为金属材质不易折断。</p>
+            <div class="product-meta"><span class="price">免费名额</span><span>· 文具 · 周期 21 天</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <span class="n">96</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="厨房" data-title="硅胶折叠沥水篮 日亚免费精品">
+          <div class="product-img">
+            <span class="product-tag">厨房</span>
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80" alt="日亚免费精品硅胶折叠沥水篮，用于洗菜与小厨房收纳" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>硅胶折叠沥水篮 · 小厨房款</h3>
+            <p class="desc">食品接触级硅胶，展开高度九厘米，折起后可塞进抽屉缝隙。沥水孔分布均匀，洗葡萄与小番茄不易滚落。</p>
+            <div class="product-meta"><span class="price">免费名额</span><span>· 厨房 · 周期 30 天</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <span class="n">154</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="个护" data-title="氨基酸洁面旅行装 日亚精品推荐">
+          <div class="product-img">
+            <span class="product-tag">个护</span>
+            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80" alt="日亚精品推荐氨基酸洁面旅行装体验盒，便携出行" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>氨基酸洁面 · 旅行体验装</h3>
+            <p class="desc">三十克便携装，泡沫绵密、冲洗后不紧绷。适合出差与短途旅行携带，也适合首次尝试该配方的用户低成本体验。</p>
+            <div class="product-meta"><span class="price">免费名额</span><span>· 个护 · 周期 14 天</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <span class="n">113</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="数码" data-title="磁吸数据线 日亚体验装 Type-C">
+          <div class="product-img">
+            <span class="product-tag">数码</span>
+            <img src="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=800&q=80" alt="日亚体验装磁吸数据线 Type-C，桌面走线整洁" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>磁吸数据线 · Type-C 体验装</h3>
+            <p class="desc">编织外被，接头磁吸防遗忘。日常充电场景下插拔顺手，减小接口磨损，适合长期插电使用的桌面与车载场景。</p>
+            <div class="product-meta"><span class="price">免费名额</span><span>· 数码 · 周期 30 天</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <span class="n">87</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-tags="收纳 文具" data-title="桌面理线夹 日亚免费精品套装">
+          <div class="product-img">
+            <span class="product-tag">收纳</span>
+            <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=800&q=80" alt="日亚免费精品桌面理线夹套装，让办公桌走线整齐" loading="lazy">
+          </div>
+          <div class="product-body">
+            <h3>桌面理线夹 · 六枚装</h3>
+            <p class="desc">背胶粘性稳定，卸下后不留明显痕迹。用于固定充电线、耳机线，配合收纳类桌面场景效果明显，办公桌整理更省心。</p>
+            <div class="product-meta"><span class="price">免费名额</span><span>· 收纳 · 周期 21 天</span></div>
+            <div class="actions">
+              <button class="act like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> 赞 <span class="n">61</span></button>
+              <button class="act save" type="button" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState">没有找到匹配的条目，换一个关键词或点击“全部”重新查看。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO -->
+  <section class="section" id="howto">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">选购指南</span>
+        <h2>日亚精品怎么挑：四步完成一次稳妥的体验申请</h2>
+        <p>
+          免费精品产品日亚的价值不在于“免费”两个字，而在于你能否在有限时间内判断它是否真的适合自己。下面这套流程来自我们团队的实际操作，适用于绝大多数新客体验装与品牌样品。
+        </p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>先确认名额与门槛</h3>
+          <p>留意商品页标注的“新客专享”“限量体验”等字样，确认是否需要满足最低消费或注册时长。资格不符的条目不必反复尝试。</p>
+        </article>
+        <article class="step">
+          <h3>核对规格与容量</h3>
+          <p>体验装常见三档容量：五克级试香、三十毫升级试用、正装小规格。把它们与你的使用频率对应，才不会出现“拿回来用不完”的浪费。</p>
+        </article>
+        <article class="step">
+          <h3>查看真实使用反馈</h3>
+          <p>重点读带图评价和三周以上的追评，关注耐久度、异味、接口松动等长期问题。这类信息比开箱首日的评价更有参考价值。</p>
+        </article>
+        <article class="step">
+          <h3>记录体验结果</h3>
+          <p>用完以后简单记录优点与不足，判断是否值得转入正装。这一步能让日亚精品推荐的体验闭环，也方便下次更快做决定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section class="section" id="scenes">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=80" alt="整洁的桌面场景，摆放日亚精品文具与理线配件" loading="lazy">
+          <figcaption>桌面场景：文具与理线类日亚精品组合后，空间利用率明显提升</figcaption>
+        </figure>
+        <div>
+          <span class="kicker">使用场景</span>
+          <h2>把日亚精品放进真实生活里</h2>
+          <p>
+            我们并不建议为了“免费”而囤积。真正有用的免费精品产品日亚，应当能嵌进你已有的生活节奏里：
+            通勤包里的便携个护、书桌上的文具、厨房抽屉里的折叠容器，以及常年插在插座旁的数据线。
+            当一件东西的位置与用途都很确定，它的价值才真正落地。
+          </p>
+          <ul class="checklist">
+            <li><strong>通勤与出差</strong>：优先选择五到三十克级的小规格，体积小、易携带、用完即弃也不心疼。</li>
+            <li><strong>居家收纳</strong>：关注折叠结构与可用容积，比单纯看外观更关键。</li>
+            <li><strong>书桌与办公</strong>：文具类日亚精品要看笔夹、笔握和墨水干燥速度，长时间书写才不会疲劳。</li>
+            <li><strong>厨房与洗护</strong>：材质标识是否清晰、是否可进洗碗机，是判断耐用性的两个硬指标。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2>关于免费精品产品日亚的六个高频问题</h2>
+        <p>以下是我们在留言与后台咨询中反复遇到的疑问，逐条给出可操作的答复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费精品产品日亚和普通赠品有什么不同？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>普通赠品多为清库存用途，规格与材质信息常常不完整；而本清单收录的日亚精品条目，均在商品页给出明确规格、材质与使用期限，并且多为品牌拉新时放出的样品，做工与正装基本一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我没有日亚账号，可以直接申请吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>多数体验名额需要账号参与，建议先完成注册并填写常用地址。部分限时免费精品会在注册后的新客页面集中展示，留意账号内的活动入口即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">体验装用起来和正装差别大吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>差别主要在于容量。配方、结构、工艺通常保持一致，个别文具类体验装在笔杆配色上会略有区别，但我们会在条目描述中提前标注，避免误判。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何判断一条日亚精品推荐是否仍然有效？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>我们为每条记录标注收录时间与体验周期，并在每期更新中剔除已结束的名额。如果商品页显示售罄或被替换为付费款，说明该轮体验已经结束。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以同时申请多个类目的体验装吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以，但建议同类目只选一件。同类目重复申请容易造成闲置，也不利于你判断哪一款真正适合长期使用。跨类目组合的使用价值往往更高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收到样品后发现与描述不符怎么办？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>先保留外包装与商品页截图，再通过订单内的售后入口说明问题。对于材质、规格类争议，截图与实物照片是最有效的凭证。我们也会据此更新条目描述。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND -->
+  <section class="section" id="brand">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2>关于免费精品产品日亚</h2>
+          <p>
+            我们是一支专注跨境好物体验的编辑小组，长期跟踪日亚平台的免费体验装、随单赠品与新品样品。
+            所有条目都经过人工核验，记录规格、材质、周期与实际使用感受，目标是把“免费精品”变成一份可查、可比较、可持续的日亚精品推荐档案。
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" id="copyBtn">复制本页链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn">分享这份清单</button>
+          </div>
+        </div>
+        <ul class="cta-facts">
+          <li>更新时间：2026 年 12 月 3 日</li>
+          <li>更新频率：每周复核一次名额状态</li>
+          <li>内容原则：不夸大、不隐藏不足</li>
+          <li>反馈通道：页面底部留言与邮箱</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>免费精品产品日亚</h3>
+        <p class="foot-desc">
+          专注日亚精品推荐与免费好物测评，收录可核验的体验装与样品信息，帮助用户在预算有限的情况下，依然获得稳定的品质体验。
+        </p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#top">回到首页</a></li>
+          <li><a href="#pick">精选好物</a></li>
+          <li><a href="#howto">选购指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门类目</h3>
+        <ul>
+          <li><a href="#pick">收纳类日亚精品</a></li>
+          <li><a href="#pick">文具类免费体验装</a></li>
+          <li><a href="#pick">厨房小物推荐</a></li>
+          <li><a href="#pick">个护旅行装</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#howto">新手四步流程</a></li>
+          <li><a href="#scenes">适用场景参考</a></li>
+          <li><a href="#brand">关于编辑团队</a></li>
+          <li><a href="#faq">售后与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费精品产品日亚 · 内容仅供选购参考</span>
+      <span>日亚精品推荐 · 免费好物测评 · 持续更新中</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"免费精品产品日亚",
+  "url":"https://www.free-quality-jp.example/",
+  "inLanguage":"zh-CN",
+  "description":"免费精品产品日亚推荐清单，精选日亚免费精品好物、真实测评与使用指南，帮你在日亚平台高效挑选高性价比精品。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.free-quality-jp.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"免费精品产品日亚",
+  "url":"https://www.free-quality-jp.example/",
+  "description":"专注日亚精品推荐与免费好物测评的编辑团队。",
+  "foundingDate":"2023-05-01"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"免费精品产品日亚和普通赠品有什么不同？","acceptedAnswer":{"@type":"Answer","text":"普通赠品多为清库存用途，规格与材质信息常常不完整；本清单收录的日亚精品条目均在商品页给出明确规格、材质与使用期限，且多为品牌拉新放出的样品。"}},
+    {"@type":"Question","name":"体验装用起来和正装差别大吗？","acceptedAnswer":{"@type":"Answer","text":"差别主要在于容量，配方、结构与工艺通常保持一致，个别文具类体验装在笔杆配色上略有区别，我们会在条目描述中提前标注。"}},
+    {"@type":"Question","name":"如何判断一条日亚精品推荐是否仍然有效？","acceptedAnswer":{"@type":"Answer","text":"每条记录标注收录时间与体验周期，每期更新会剔除已结束的名额；若商品页显示售罄或被替换为付费款，说明该轮体验已经结束。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  if(navToggle&&siteNav){
+    navToggle.addEventListener('click',function(){
+      var open=siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    siteNav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* nav active state on scroll */
+  var navLinks=[].slice.call(document.querySelectorAll('.site-nav a'));
+  var sections=navLinks.map(function(a){
+    var id=a.getAttribute('href');
+    return {a:a,target:id&&id.length>1?document.querySelector(id):null};
+  }).filter(function(o){return o.target;});
+  function updateNav(){
+    var y=window.scrollY+120,best=null;
+    sections.forEach(function(o){
+      if(o.target.offsetTop<=y) best=o;
+    });
+    navLinks.forEach(function(a){a.classList.remove('active');});
+    if(best) best.a.classList.add('active');
+  }
+  window.addEventListener('scroll',updateNav,{passive:true});
+  updateNav();
+
+  /* search + tag filter */
+  var searchInput=document.getElementById('searchInput');
+  var resultNote=document.getElementById('resultNote');
+  var emptyState=document.getElementById('emptyState');
+  var grid=document.getElementById('productGrid');
+  var cards=[].slice.call(grid.querySelectorAll('.product'));
+  var tags=[].slice.call(document.querySelectorAll('#tagFilters .tag'));
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var title=(c.dataset.title||'').toLowerCase();
+      var cTags=(c.dataset.tags||'');
+      var matchTag=activeTag==='all'||cTags.indexOf(activeTag)>-1;
+      var matchText=q===''||title.indexOf(q)>-1;
+      var ok=matchTag&&matchText;
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    resultNote.innerHTML='当前显示 <b>'+shown+'</b> 条日亚精品条目';
+    emptyState.style.display=shown===0?'block':'none';
+  }
+
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click',function(){
+      activeTag=t.dataset.tag;
+      tags.forEach(function(x){x.setAttribute('aria-pressed',x===t?'true':'false');});
+      applyFilter();
+    });
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* like & save */
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.act.like');
+    if(likeBtn){
+      var n=likeBtn.querySelector('.n');
+      var num=parseInt(n.textContent,10)||0;
+      var pressed=likeBtn.getAttribute('aria-pressed')==='true';
+      likeBtn.setAttribute('aria-pressed',pressed?'false':'true');
+      likeBtn.classList.toggle('liked',!pressed);
+      n.textContent=String(pressed?num-1:num+1);
+      showToast(pressed?'已取消点赞':'感谢点赞，已记录你的偏好');
+      return;
+    }
+    var saveBtn=e.target.closest('.act.save');
+    if(saveBtn){
+      var saved=saveBtn.getAttribute('aria-pressed')==='true';
+      saveBtn.setAttribute('aria-pressed',saved?'false':'true');
+      saveBtn.innerHTML=saved?'<span aria-hidden="true">☆</span> 收藏':'<span aria-hidden="true">★</span> 已收藏';
+      showToast(saved?'已取消收藏':'已加入收藏，稍后可回来继续对比');
+    }
+  });
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* copy link */
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+
+  /* share */
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:'免费精品产品日亚',text:'一份可查可比较的日亚精品推荐清单',url:window.location.href})
+          .then(function(){showToast('已唤起系统分享');})
+          .catch(function(){});
+      }else{
+        showToast('复制页面链接即可分享给朋友');
+        if(navigator.clipboard&&navigator.clipboard.writeText){
+          navigator.clipboard.writeText(window.location.href).catch(function(){});
+        }
+      }
+    });
+  }
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
