@@ -1,0 +1,1055 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全国洗浴信息论坛威客_洗浴行业任务对接平台_洗浴论坛威客服务</title>
+<meta name="description" content="全国洗浴信息论坛威客平台，汇集洗浴行业设计、装修、设备采购与线上推广等发布与接单信息，提供公开透明的威客任务对接与行业交流。">
+<meta name="keywords" content="全国洗浴信息论坛威客,洗浴论坛威客,洗浴行业威客,洗浴信息论坛,洗浴任务对接">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="全国洗浴信息论坛威客">
+<meta property="og:description" content="洗浴行业威客任务发布与对接平台，涵盖行业设计、装修、设备与推广需求。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.xuyuxinxi-forum.cn/">
+<style>
+:root{
+  --brand:#0f6b6e;
+  --brand-2:#12888c;
+  --brand-ink:#0a4a4d;
+  --accent:#e9843b;
+  --accent-soft:#fdf1e6;
+  --bg:#f4f7f8;
+  --surface:#ffffff;
+  --ink:#17323a;
+  --ink-2:#4a656e;
+  --line:#dbe6e9;
+  --shadow:0 8px 26px rgba(15,107,110,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;font-weight:700}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-ink),var(--brand));
+  color:#e7f6f6;
+  font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
+.topbar strong{color:#ffd9b8}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.12rem;font-weight:800;letter-spacing:.3px;color:var(--brand-ink);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.15rem;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .72rem;border-radius:10px;
+  font-size:.92rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s,transform .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e8f4f4;color:var(--brand-ink);transform:translateY(-1px)}
+nav.main a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .85rem;font-size:.9rem;font-weight:600;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(233,132,59,.22),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(18,136,140,.25),transparent 60%),
+    linear-gradient(160deg,#0e5c60,#123f47 70%);
+  color:#e9f6f6;
+  padding:3.4rem 0 3rem;
+}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.5rem);color:#fff;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffc899}
+.hero p.lead{font-size:1rem;color:#c9e3e4;max-width:34em}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.25rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#3a1c05;box-shadow:0 8px 20px rgba(233,132,59,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px rgba(233,132,59,.42)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#e6f7f7;border-color:rgba(255,255,255,.34)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:#ffc899}
+.hero-stats div span{font-size:.82rem;color:#a9cfd1}
+.hero-art{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.2);
+  box-shadow:0 20px 50px rgba(0,0,0,.35);
+  background:#0d3f45;
+}
+.hero-art img{width:100%;object-fit:cover;aspect-ratio:4/3}
+
+/* 通用 section */
+section{padding:3.1rem 0}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:#e6f3f3;padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+  text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.32rem,2.4vw,1.75rem);color:var(--brand-ink)}
+.sec-head p{color:var(--ink-2);font-size:.97rem;margin:0}
+.alt{background:var(--surface)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.25rem 1.1rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,107,110,.16);border-color:#bcd9da}
+.card h3{font-size:1.03rem;color:var(--brand-ink);margin-bottom:.45rem}
+.card p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:#e8f4f4;border-radius:8px;padding:.15rem .55rem;margin-bottom:.7rem;
+}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f4f4,#fdf1e6);color:var(--brand-ink);
+  font-weight:800;font-size:1rem;margin-bottom:.8rem;
+}
+
+/* 任务筛选 */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:.75rem;margin-bottom:1.3rem;box-shadow:var(--shadow);
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.92rem;color:var(--ink);background:#fbfdfd;
+  font-family:inherit;
+}
+.filter-bar input[type="search"]:focus{outline:3px solid rgba(18,136,140,.35);border-color:var(--brand)}
+.tags{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fbfdfd;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .85rem;font-size:.84rem;font-weight:600;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{background:#e8f4f4;color:var(--brand-ink)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-count{font-size:.84rem;color:var(--ink-2);margin:0 0 .9rem}
+.filter-count strong{color:var(--brand-ink)}
+
+.task-grid{display:grid;gap:1rem;grid-template-columns:repeat(3,1fr)}
+.task{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.task:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(15,107,110,.14)}
+.task .row{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.task .cat{font-size:.74rem;font-weight:800;color:#a04d12;background:var(--accent-soft);padding:.16rem .55rem;border-radius:8px}
+.task .price{font-size:.92rem;font-weight:800;color:var(--brand)}
+.task h3{font-size:.99rem;margin:0;color:var(--brand-ink)}
+.task p{font-size:.86rem;color:var(--ink-2);margin:0}
+.task .meta{font-size:.78rem;color:#7b939b;display:flex;gap:.8rem;flex-wrap:wrap}
+.task-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem;border-top:1px dashed var(--line)}
+.mini{
+  border:1px solid var(--line);background:#fbfdfd;border-radius:9px;padding:.34rem .7rem;
+  font-size:.8rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.mini:hover{background:#e8f4f4;color:var(--brand-ink);transform:translateY(-1px)}
+.mini.liked{background:#e6f3f3;border-color:#9fd4d6;color:var(--brand-ink)}
+.mini.saved{background:var(--accent-soft);border-color:#f0c39c;color:#a04d12}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.2rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfdfd;font-size:.92rem;
+}
+
+/* 图片资讯 */
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.news-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,107,110,.16)}
+.news-item figure{margin:0;overflow:hidden;background:#dfecee}
+.news-item img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.news-item:hover img{transform:scale(1.05)}
+.news-body{padding:1rem 1.1rem 1.15rem}
+.news-body .date{font-size:.76rem;color:#7b939b;letter-spacing:.02em}
+.news-body h3{font-size:1rem;color:var(--brand-ink);margin:.35rem 0 .45rem}
+.news-body p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:.9rem}
+caption{text-align:left;padding:.9rem 1.1rem;font-weight:700;color:var(--brand-ink);font-size:.95rem;border-bottom:1px solid var(--line)}
+th,td{padding:.72rem 1rem;text-align:left;border-bottom:1px solid #eef4f5}
+thead th{background:#f1f8f8;color:var(--brand-ink);font-weight:700;font-size:.86rem}
+tbody tr:hover{background:#f8fbfb}
+tbody tr:last-child td{border-bottom:0}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.qa{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(15,107,110,.06)}
+.qa button{
+  width:100%;text-align:left;padding:.95rem 1.1rem;background:none;border:0;cursor:pointer;
+  font-family:inherit;font-size:.96rem;font-weight:700;color:var(--brand-ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.qa button:hover{background:#f5fbfb}
+.qa button:focus-visible{outline:3px solid rgba(18,136,140,.4);outline-offset:-3px}
+.qa .plus{color:var(--accent);font-size:1.15rem;font-weight:700;transition:transform .25s}
+.qa.open .plus{transform:rotate(45deg)}
+.qa .panel{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.qa .panel p{padding:0 1.1rem 1.05rem;margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* 数据条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.metric{
+  background:linear-gradient(160deg,#ffffff,#eef7f7);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.metric strong{display:block;font-size:1.6rem;color:var(--brand);letter-spacing:.5px}
+.metric span{font-size:.84rem;color:var(--ink-2)}
+
+/* 行动区 */
+.cta-band{
+  background:linear-gradient(120deg,#0e5c60,#135a52 60%,#1a4a3d);
+  color:#e6f7f4;border-radius:22px;padding:2.2rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 46px rgba(14,92,96,.28);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.25rem,2.2vw,1.6rem)}
+.cta-band p{color:#bfe0dd;margin:0;font-size:.93rem}
+.cta-band .btn-row{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+form.quick{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-top:1.1rem}
+form.quick input,form.quick select{
+  width:100%;padding:.62rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#eafafa;font-family:inherit;font-size:.88rem;
+}
+form.quick input::placeholder{color:#a7ccce}
+form.quick input:focus,form.quick select:focus{outline:3px solid rgba(233,132,59,.5);border-color:rgba(255,255,255,.6)}
+form.quick .full{grid-column:1/-1}
+.form-msg{font-size:.84rem;color:#ffd2ab;min-height:1.2em;margin-top:.5rem}
+
+/* 页脚 */
+footer.site{background:#0d2f34;color:#a9c6c8;padding:2.4rem 0 1.2rem;font-size:.88rem}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#e6f5f5;font-size:.94rem;margin-bottom:.8rem}
+footer.site a:hover,footer.site a:focus-visible{color:#ffc899;text-decoration:underline}
+footer.site li{margin-bottom:.4rem}
+.foot-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7fa3a6;
+}
+
+/* 浮动控件 */
+.totop{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:70;
+  width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:700;
+  box-shadow:0 10px 24px rgba(15,107,110,.34);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#123f47;color:#e9f8f8;padding:.62rem 1.1rem;border-radius:999px;
+  font-size:.86rem;box-shadow:0 12px 30px rgba(0,0,0,.3);z-index:90;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.8rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .task-grid,.news{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr;text-align:left}
+  .cta-band .btn-row{justify-content:flex-start}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  nav.main{
+    display:none;width:100%;order:3;margin-left:0;
+    border-top:1px solid var(--line);padding-top:.5rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{padding:.6rem .8rem}
+  .nav-toggle{display:inline-block}
+  .g3,.g4,.g2,.task-grid,.news{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-stats{gap:1.1rem}
+  form.quick{grid-template-columns:1fr}
+  .cta-band{padding:1.5rem}
+  footer.site .cols{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.xuyuxinxi-forum.cn/#website",
+      "url":"https://www.xuyuxinxi-forum.cn/",
+      "name":"全国洗浴信息论坛威客",
+      "description":"洗浴行业威客任务发布与对接平台，汇集设计、装修、设备采购与线上推广需求。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.xuyuxinxi-forum.cn/#organization"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.xuyuxinxi-forum.cn/#organization",
+      "name":"全国洗浴信息论坛威客",
+      "url":"https://www.xuyuxinxi-forum.cn/",
+      "foundingDate":"2016",
+      "areaServed":"中国",
+      "description":"面向洗浴、温泉、汗蒸、足浴门店与从业者的行业信息交流与威客协作平台。",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "contactType":"客户服务",
+        "email":"service@xuyuxinxi-forum.cn",
+        "availableLanguage":"zh-CN"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"全国洗浴信息论坛威客主要做什么？","acceptedAnswer":{"@type":"Answer","text":"平台围绕洗浴门店的设计、装修、设备采购、运营推广等需求发布威客任务，由行业内的设计、施工、设备与服务从业者公开接单。"}},
+        {"@type":"Question","name":"发布洗浴行业任务需要付费吗？","acceptedAnswer":{"@type":"Answer","text":"基础发布与浏览不收费，需要平台协助筛选、验收或托管服务的项目可选用增值服务，费用在发布前逐项明示。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>行业资讯更新于 <strong>2026年12月3日</strong> · 每日整理洗浴论坛威客需求动态</span>
+    <span>任务对接全程留痕，公开可查</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-wrap">
+    <a class="logo" href="#top" aria-label="全国洗浴信息论坛威客 首页">
+      <span class="mark" aria-hidden="true">洗</span>
+      全国洗浴信息论坛威客
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">平台概览</a></li>
+        <li><a href="#tasks">威客任务</a></li>
+        <li><a href="#fields">服务领域</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#price">价格参考</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">发布需求</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <h1 id="heroTitle">全国洗浴信息论坛威客，让<em>洗浴行业需求</em>找到对的人</h1>
+        <p class="lead">从门头设计、空间改造、设备采购到线上推广，全国洗浴信息论坛威客把分散的洗浴门店需求汇聚成可筛选、可比价、可留痕的任务。门店与从业者在这里公开交流、互相验证，减少中间环节带来的信息差。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#tasks">浏览在招任务</a>
+          <a class="btn btn-ghost" href="#join">发布洗浴需求</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3.8 万+</strong><span>注册行业用户</span></div>
+          <div><strong>7,600+</strong><span>累计成交任务</span></div>
+          <div><strong>31 省</strong><span>服务覆盖区域</span></div>
+          <div><strong>96 小时</strong><span>平均接单响应</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1100&q=70"
+             alt="明亮整洁的洗浴中心休息区，木质长凳与暖色灯光，代表洗浴门店空间升级需求" loading="eager" width="1100" height="825">
+      </div>
+    </div>
+  </section>
+
+  <!-- 平台概览 -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">平台概览</span>
+        <h2 id="aboutTitle">一个懂洗浴行业的威客协作社区</h2>
+        <p>全国洗浴信息论坛威客不是泛化的外包市场。平台只围绕洗浴、温泉、汗蒸、足浴与休闲水疗门店的真实经营场景组织任务，发布方能按城市、预算与工期筛选，接单方能凭案例与口碑接活。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <span class="ico" aria-hidden="true">需</span>
+          <span class="tag">发布方</span>
+          <h3>门店需求集中发布</h3>
+          <p>新店筹备、老店翻新、设备更换、淡季引流，门店可以用统一格式描述需求，避免在多个群聊里反复解释同一件事。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">接</span>
+          <span class="tag">接单方</span>
+          <h3>从业者公开接单</h3>
+          <p>设计师、施工队、设备经销商、运营顾问按擅长方向展示履历与作品，接单记录在论坛内留存，形成可积累的行业信誉。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">验</span>
+          <span class="tag">协作机制</span>
+          <h3>过程留痕与经验互通</h3>
+          <p>方案、报价、工期节点在任务页内记录，其他成员可参考比对。讨论区沉淀了大量踩坑经验，帮助后来者少走弯路。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 威客任务 -->
+  <section id="tasks" aria-labelledby="tasksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">正在对接</span>
+        <h2 id="tasksTitle">洗浴论坛威客任务列表</h2>
+        <p>下列任务来自各地洗浴门店与品牌方，可按关键词或类别筛选。点击“点赞”与“收藏”即可记录你关心的任务，状态会即时保留在当前页面。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="taskSearch" class="sr-only" style="position:absolute;left:-9999px">搜索洗浴威客任务</label>
+        <input type="search" id="taskSearch" placeholder="输入城市、类别或关键词，例如：门头设计、汗蒸房、苏州" autocomplete="off">
+        <div class="tags" id="tagFilter" role="group" aria-label="任务类别筛选">
+          <button class="chip on" data-cat="全部" type="button">全部</button>
+          <button class="chip" data-cat="设计" type="button">设计</button>
+          <button class="chip" data-cat="装修" type="button">装修</button>
+          <button class="chip" data-cat="设备" type="button">设备</button>
+          <button class="chip" data-cat="推广" type="button">推广</button>
+        </div>
+      </div>
+      <p class="filter-count" id="filterCount" aria-live="polite">共 <strong>8</strong> 条任务</p>
+
+      <div class="task-grid" id="taskGrid">
+
+        <article class="task" data-cat="设计" data-key="苏州 门头 洗浴 设计 新中式">
+          <div class="row"><span class="cat">设计</span><span class="price">预算 1.8 万</span></div>
+          <h3>苏州园区洗浴中心门头与导视系统设计</h3>
+          <p>新中式风格门头，含夜景灯光与楼层导视，需要近三年同类门店案例，交付平面与效果图。</p>
+          <div class="meta"><span>江苏·苏州</span><span>工期 20 天</span></div>
+          <div class="task-actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 42</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="task" data-cat="装修" data-key="成都 汗蒸房 装修 施工 玛瑙石">
+          <div class="row"><span class="cat">装修</span><span class="price">预算 26 万</span></div>
+          <h3>成都武侯区汗蒸房整体施工改造</h3>
+          <p>约 180㎡ 汗蒸区翻新，含玛瑙石墙面、地暖电路与排风改造，需配合门店夜间施工。</p>
+          <div class="meta"><span>四川·成都</span><span>工期 35 天</span></div>
+          <div class="task-actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 68</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="task" data-cat="设备" data-key="西安 水疗 设备 采购 循环过滤">
+          <div class="row"><span class="cat">设备</span><span class="price">预算 9.6 万</span></div>
+          <h3>西安水疗池循环过滤系统设备采购</h3>
+          <p>需提供循环泵、砂缸、臭氧消毒与水质监测四套设备的品牌对比与本地安装服务报价。</p>
+          <div class="meta"><span>陕西·西安</span><span>交付 15 天</span></div>
+          <div class="task-actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 31</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="task" data-cat="推广" data-key="杭州 小红书 抖音 洗浴 门店 引流">
+          <div class="row"><span class="cat">推广</span><span class="price">预算 3.2 万</span></div>
+          <h3>杭州足浴门店冬季引流内容代运营</h3>
+          <p>冬季 45 天内容运营，含短视频脚本、到店探店合作与团购套餐设计，要求周报数据回传。</p>
+          <div class="meta"><span>浙江·杭州</span><span>周期 45 天</span></div>
+          <div class="task-actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 55</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="task" data-cat="设计" data-key="沈阳 洗浴 品牌 VI 视觉 升级">
+          <div class="row"><span class="cat">设计</span><span class="price">预算 1.2 万</span></div>
+          <h3>沈阳洗浴品牌 VI 与会员物料升级</h3>
+          <p>品牌标识优化、会员卡、拖鞋袋、毛巾绣字与价目表模板，需可交付印刷源文件。</p>
+          <div class="meta"><span>辽宁·沈阳</span><span>工期 12 天</span></div>
+          <div class="task-actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 24</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="task" data-cat="装修" data-key="重庆 老店 翻新 洗浴 休息大厅">
+          <div class="row"><span class="cat">装修</span><span class="price">预算 18 万</span></div>
+          <h3>重庆渝北老店休息大厅翻新</h3>
+          <p>休息大厅约 120㎡，需解决地面防潮与灯光偏暗问题，保留原有床位布局并更换软包。</p>
+          <div class="meta"><span>重庆</span><span>工期 28 天</span></div>
+          <div class="task-actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 47</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="task" data-cat="设备" data-key="广州 蒸汽 桑拿 锅炉 更换 节能">
+          <div class="row"><span class="cat">设备</span><span class="price">预算 6.8 万</span></div>
+          <h3>广州桑拿房蒸汽锅炉节能更换</h3>
+          <p>现有锅炉能耗偏高，寻求同等出汽量下的节能替代方案，需含安装、调试与一年维保。</p>
+          <div class="meta"><span>广东·广州</span><span>交付 18 天</span></div>
+          <div class="task-actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 39</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="task" data-cat="推广" data-key="武汉 洗浴 会员 体系 运营 顾问">
+          <div class="row"><span class="cat">推广</span><span class="price">预算 2.4 万</span></div>
+          <h3>武汉洗浴会员体系与储值方案顾问</h3>
+          <p>梳理现有会员卡权益，设计储值阶梯与到店频次激励方案，输出两套可落地执行表。</p>
+          <div class="meta"><span>湖北·武汉</span><span>周期 30 天</span></div>
+          <div class="task-actions">
+            <button class="mini like" type="button" aria-pressed="false">赞 33</button>
+            <button class="mini save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有匹配的任务。可以换一个城市、类别或更短的关键词再试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务领域 -->
+  <section id="fields" class="alt" aria-labelledby="fieldsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">服务领域</span>
+        <h2 id="fieldsTitle">洗浴行业威客常见的四类协作方向</h2>
+        <p>洗浴门店的经营链条比多数零售业态更长，从选址到开业、从设备到口碑，每个环节都需要专业协助。以下四个方向构成了全国洗浴信息论坛威客任务的主要结构。</p>
+      </div>
+
+      <div class="grid g4">
+        <article class="card">
+          <span class="tag">方向一</span>
+          <h3>空间与品牌设计</h3>
+          <p>门头、导视、洗浴区动线、休息大厅布局与品牌视觉系统的整体设计，强调耐潮材料与夜间照明效果的统一，让门店在夜间街上更容易被记住。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方向二</span>
+          <h3>施工与翻新改造</h3>
+          <p>汗蒸房、水疗池、桑拿房与公共区域的施工改造，重点处理防水、防滑、排湿与设备管线的协同，避免开业后反复返修增加停业损失。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方向三</span>
+          <h3>设备采购与运维</h3>
+          <p>循环过滤、蒸汽锅炉、水处理与供暖设备的比价采购，以及后续保养计划。设备采购任务常附带能耗对比与维保条款，便于门店长期核算成本。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方向四</span>
+          <h3>运营与线上推广</h3>
+          <p>会员储值体系、淡旺季活动、团购套餐与内容代运营。推广任务要求提供可核验的阶段数据，避免只看曝光不看实际到店转化。</p>
+        </article>
+      </div>
+
+      <div class="metrics" style="margin-top:1.4rem">
+        <div class="metric"><strong>1,240</strong><span>在租设计类任务</span></div>
+        <div class="metric"><strong>860</strong><span>施工类任务对接</span></div>
+        <div class="metric"><strong>2,150</strong><span>设备采购咨询</span></div>
+        <div class="metric"><strong>730</strong><span>推广与运营任务</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行业资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">行业资讯</span>
+        <h2 id="newsTitle">洗浴信息论坛近期讨论与需求点评</h2>
+        <p>来自论坛讨论区的整理内容，聚焦门店筹备与运营中的具体问题上，也反映当前威客任务的热点变化。</p>
+      </div>
+
+      <div class="news">
+        <article class="news-item">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=70"
+                 alt="洗浴中心公共洗浴区一角，瓷砖墙面与淋浴装置整洁明亮" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="news-body">
+            <span class="date">2026-11-28</span>
+            <h3>冬季翻新潮带动施工类威客任务回升</h3>
+            <p>进入十一月后，北方与中部城市的老店翻新需求明显增加，防水与排湿改造成为报价清单里出现频率最高的两项。发布方普遍希望施工方承诺夜间可作业，以减少停业损失。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=800&q=70"
+                 alt="带有暖光灯具的室内水疗休息空间，墙面为柔和中性色" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="news-body">
+            <span class="date">2026-11-19</span>
+            <h3>门店设计从“豪华堆料”转向“动线合理”</h3>
+            <p>论坛讨论显示，越来越多门店在发布设计任务时把重点放在通道宽度、更衣动线和自助取用区的位置上。设计类威客反馈，能讲清动线逻辑的方案比单纯效果图更容易被选中。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=70"
+                 alt="水疗设备管道与过滤装置细节，用于说明洗浴设备采购与运维需求" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="news-body">
+            <span class="date">2026-11-07</span>
+            <h3>设备采购任务普遍要求附带能耗对比</h3>
+            <p>水循环与蒸汽设备是长期成本大头。近期多个设备类威客任务明确要求提供两家以上品牌的能耗与维保对比，门店希望在签约前把三年使用成本算清楚。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=70"
+                 alt="洗浴门店前台与会员登记区域，描述会员体系与储值推广场景" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="news-body">
+            <span class="date">2026-10-26</span>
+            <h3>会员储值方案进入精细化阶段</h3>
+            <p>单靠折扣的储值活动吸引力减弱，更多门店开始关注到店频次与消费结构。运营类威客任务里，要求输出可执行的会员分层表与回访节奏的比例明显提高。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=70"
+                 alt="汗蒸与桑拿区域石材墙面与木质座椅，体现施工工艺与材料选择" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="news-body">
+            <span class="date">2026-10-12</span>
+            <h3>汗蒸房材料选择需要提前约定验收标准</h3>
+            <p>论坛中出现多起关于石材铺贴平整度与缝宽的认识分歧。有经验的施工方建议在任务描述阶段就写明材料等级、缝宽范围与验收方式，减少后期返工争执。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1559599101-f09722fb4948?auto=format&fit=crop&w=800&q=70"
+                 alt="线上内容运营场景，手机与笔记本并排，对应洗浴门店线上推广需求" loading="lazy" width="800" height="500">
+          </figure>
+          <div class="news-body">
+            <span class="date">2026-09-30</span>
+            <h3>推广任务开始强调到店核销数据</h3>
+            <p>品牌方对推广效果的判断方式在变化：曝光量之外，更看重团购核销与储值转化。多个推广类威客任务已要求按周提交后台截图与核销笔数，作为阶段付款依据。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 价格参考 -->
+  <section id="price" class="alt" aria-labelledby="priceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">价格参考</span>
+        <h2 id="priceTitle">洗浴民生类威客任务的常见报价区间</h2>
+        <p>以下区间整理自平台近期已成交任务，受城市、面积、材料等级与工期影响会有浮动，仅作为发布预算与接单报价时的对照参考。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>全国洗浴信息论坛威客 · 任务报价参考区间（2026年第四季度）</caption>
+          <thead>
+            <tr>
+              <th scope="col">任务类型</th>
+              <th scope="col">常见规模</th>
+              <th scope="col">报价区间</th>
+              <th scope="col">常见工期</th>
+              <th scope="col">验收关注点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>门头与导视设计</td>
+              <td>单店单面门头</td>
+              <td>0.8 万 – 2.6 万</td>
+              <td>10 – 25 天</td>
+              <td>夜间照明效果、施工图深度</td>
+            </tr>
+            <tr>
+              <td>洗浴区整体改造</td>
+              <td>100 – 250㎡</td>
+              <td>14 万 – 32 万</td>
+              <td>25 – 45 天</td>
+              <td>防水层数与闭水试验记录</td>
+            </tr>
+            <tr>
+              <td>汗蒸房新建施工</td>
+              <td>30 – 80㎡</td>
+              <td>6 万 – 18 万</td>
+              <td>18 – 35 天</td>
+              <td>材料等级、排湿风量</td>
+            </tr>
+            <tr>
+              <td>水循环与过滤设备</td>
+              <td>单池系统</td>
+              <td>5 万 – 12 万</td>
+              <td>10 – 20 天</td>
+              <td>能耗对比、维保条款</td>
+            </tr>
+            <tr>
+              <td>蒸汽锅炉更换</td>
+              <td>中型桑拿房</td>
+              <td>4 万 – 9 万</td>
+              <td>12 – 20 天</td>
+              <td>安装调试报告、安全附件</td>
+            </tr>
+            <tr>
+              <td>内容代运营</td>
+              <td>单店 30 – 60 天</td>
+              <td>1.8 万 – 5 万</td>
+              <td>按月结算</td>
+              <td>核销数据、素材原创度</td>
+            </tr>
+            <tr>
+              <td>会员体系顾问</td>
+              <td>单店体系梳理</td>
+              <td>1.5 万 – 3.6 万</td>
+              <td>20 – 40 天</td>
+              <td>执行表可用性、回访节奏</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="margin-top:1rem;color:var(--ink-2);font-size:.9rem">报价差异主要来自材料与人工成本。建议发布方在任务描述中写清面积、现状照片与期望完成时间，可显著缩短接单方的评估周期；接单方则应把不确定项单列，避免后期变更争议。</p>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于洗浴论坛威客的常见疑问</h2>
+        <p>点击问题即可展开答案，也可在发布需求前先了解平台的协作方式与费用说明。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">全国洗浴信息论坛威客主要做什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="panel"><p>平台围绕洗浴、温泉、汗蒸与足浴门店的设计、装修、设备采购和运营推广需求发布威客任务，由行业内的设计、施工、设备与服务从业者公开接单。与泛化外包不同，任务描述、报价与交付节点都按洗浴门店场景组织，方便双方快速对齐。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">发布洗浴行业任务需要付费吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="panel"><p>基础发布与浏览不收费，需要平台协助筛选、验收或托管的项目可选用增值服务，费用在发布前逐项明示。接单方浏览任务与提交报价同样不收费，无需提前购买会员。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">如何判断接单方的案例是否真实？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="panel"><p>建议查看任务页内记录的过往成交与评价，并索要可核验的现场照片、合同片段或门店联系方式。平台鼓励发布方在验收完成后补充简短评价，让后续需求方有据可参考。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">任务发布后多久能收到报价？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="panel"><p>常规任务的平均首次响应时间在 96 小时以内，门头设计与设备采购类响应更快。描述中若包含面积、现状照片与预算区间，通常会收到更具体的报价而非泛泛询问。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">出现交付争议如何处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="panel"><p>先在任务页内说明争议点与双方认可的事实，再由平台记录并组织复核。施工与设备类任务建议在开工前约定验收标准与阶段节点，这会成为复核时的重要依据。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 发布需求 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">把你的洗浴需求写成一份清晰的任务</h2>
+          <p>留下城市与需求方向，平台会推送对应类别的接单方。所有填写内容仅用于任务匹配，页面内的表单不会自动提交，可先验证你的需求描述是否完整。</p>
+          <form class="quick" id="joinForm" novalidate>
+            <label class="full" for="fCity" style="position:absolute;left:-9999px">城市</label>
+            <input id="fCity" type="text" placeholder="所在城市，例如：南京" required>
+            <label for="fType" style="position:absolute;left:-9999px">需求类别</label>
+            <select id="fType">
+              <option value="空间设计">空间设计</option>
+              <option value="施工翻新">施工翻新</option>
+              <option value="设备采购">设备采购</option>
+              <option value="运营推广">运营推广</option>
+            </select>
+            <label class="full" for="fDesc" style="position:absolute;left:-9999px">需求简述</label>
+            <input class="full" id="fDesc" type="text" placeholder="一句话说明需求，例如：120㎡ 洗浴区翻新，需夜间施工" required>
+            <div class="full" style="display:flex;gap:.6rem;flex-wrap:wrap">
+              <button class="btn btn-primary" type="submit">预填需求单</button>
+              <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+            </div>
+            <p class="form-msg full" id="formMsg" aria-live="polite"></p>
+          </form>
+        </div>
+        <div>
+          <h3 style="color:#fff;font-size:1.05rem">发布小贴士</h3>
+          <ul style="color:#bfe0dd;font-size:.9rem;display:grid;gap:.5rem">
+            <li>· 写清面积、现状与期望完成时间</li>
+            <li>· 附上两到三张现状照片更易收到准确报价</li>
+            <li>· 预算可给区间，暂不明确也没关系</li>
+            <li>· 明确是否允许夜间施工与停业安排</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>全国洗浴信息论坛威客</h4>
+        <p>面向洗浴、温泉、汗蒸与足浴门店的行业信息交流与威客协作平台。任务发布、报价对比与交付记录集中在同一处，减少沟通往返。</p>
+      </div>
+      <div>
+        <h4>任务方向</h4>
+        <ul>
+          <li><a href="#fields">空间与品牌设计</a></li>
+          <li><a href="#fields">施工翻新改造</a></li>
+          <li><a href="#fields">设备采购与运维</a></li>
+          <li><a href="#fields">运营与线上推广</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站点导航</h4>
+        <ul>
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#tasks">威客任务</a></li>
+          <li><a href="#price">价格参考</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>邮箱：service@xuyuxinxi-forum.cn</li>
+          <li>服务时间：工作日 9:00 – 18:00</li>
+          <li>任务信息以页面公开展示为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2016 – 2026 全国洗浴信息论坛威客 · 洗浴行业威客协作平台</span>
+      <span>页面内容更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮跟随滚动 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function markActive(){
+    var pos = window.scrollY + 140, current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var on = current && a.getAttribute('href') === '#' + current;
+      a.classList.toggle('active', !!on);
+    });
+  }
+  window.addEventListener('scroll', markActive, {passive:true});
+  markActive();
+
+  /* 任务筛选 + 搜索 */
+  var taskGrid = document.getElementById('taskGrid');
+  var cards = Array.prototype.slice.call(taskGrid.querySelectorAll('.task'));
+  var searchInput = document.getElementById('taskSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagFilter .chip'));
+  var filterCount = document.getElementById('filterCount');
+  var emptyState = document.getElementById('emptyState');
+  var activeCat = '全部';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okCat = activeCat === '全部' || cat === activeCat;
+      var okQ = !q || key.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    filterCount.innerHTML = '共 <strong>' + shown + '</strong> 条任务';
+    emptyState.hidden = shown !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('on');
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+  }
+
+  taskGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('button.mini');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var liked = btn.classList.toggle('liked');
+      var num = parseInt(btn.textContent.replace(/[^0-9]/g,''),10) || 0;
+      num = liked ? num + 1 : Math.max(0, num - 1);
+      btn.textContent = '赞 ' + num;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '已点赞，感谢你的关注' : '已取消点赞');
+    } else if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已加入收藏列表' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    var qa = btn.parentElement;
+    var panel = qa.querySelector('.panel');
+    var open = qa.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 需求单预填校验 */
+  var joinForm = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var city = document.getElementById('fCity').value.trim();
+    var type = document.getElementById('fType').value;
+    var desc = document.getElementById('fDesc').value.trim();
+    if(!city || !desc){
+      formMsg.textContent = '请补全城市与需求简述，再预填需求单。';
+      return;
+    }
+    formMsg.textContent = '需求单已预填：' + city + ' · ' + type + ' · ' + desc + '（可继续补充面积与工期）';
+    toast('需求信息已记录在页面上');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
